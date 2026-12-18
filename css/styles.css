@@ -63,27 +63,27 @@ ul li a:hover:not(.active) {
 
 @font-face {
     font-family:SherwoodRegular;
-    src: url(fonts/SherwoodRegular.ttf) format("truetype");
+    src: url(./fonts/SherwoodRegular.ttf) format("truetype");
 }
 
 @font-face {
     font-family:RocknRollOne-Regular;
-    src: url(fonts/RocknRollOne-Regular.ttf) format("truetype");
+    src: url(./onts/RocknRollOne-Regular.ttf) format("truetype");
 }
 
 @font-face {
     font-family:ReggaeOne-Regular;
-    src: url(fonts/ReggaeOne-Regular.ttf) format("truetype");
+    src: url(./fonts/ReggaeOne-Regular.ttf) format("truetype");
 }
 
 @font-face {
     font-family:AncientHylian;
-    src: url(fonts/AncientHylian.otf) format("opentype");
+    src: url(./fonts/AncientHylian.otf) format("opentype");
 }
 
 @font-face {
     font-family:BOTW;
-    src: url(fonts/TheWildBreathOfZelda-15Lv.ttf) format("truetype")
+    src: url(./fonts/TheWildBreathOfZelda-15Lv.ttf) format("truetype")
 }
 
 h1 {
@@ -103,4 +103,11 @@ p {
     text-align:center;
     padding-top:0px;
     padding-bottom:10px;
+}
+
+.div1 {
+    padding-bottom:100px; 
+    padding-left:60px; 
+    padding-right:60px; 
+    padding-top:0px
 }
