@@ -33,6 +33,13 @@ a {
     place-items:center;
 }
 
+.art-list {
+    background-color:#ced4da80; 
+    padding:20px; 
+    border-left:20px solid #adb5bdFF; 
+    border-right:20px solid #adb5bdFF;
+}
+
 ul {
     list-style-type:none;
     margin:0;
