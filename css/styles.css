@@ -114,9 +114,13 @@ p {
 
 .div1 {
     padding-bottom:100px; 
-    /*padding-left:60px; 
-    padding-right:60px; */
-    padding-top:0px
+    padding-left:60px; 
+    padding-right:60px;
+    padding-top:0px;
+    white-space: normal;
+    width: 50%;
+    min-width: 800px;
+    margin: 0 auto;
 }
 
 .div2 {
@@ -128,9 +132,4 @@ p {
     font-family:AncientHylian; 
     color:#344e41b3; 
     padding-bottom:10px;
-}
-
-.size-wrap {
-    white-space: normal;
-    width: 600px;
 }
