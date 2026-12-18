@@ -2,7 +2,7 @@
 Current Color Palette:
 */
 body {
-    background-image: url(../images/exuu5e8qqus612.jpg); 
+    background-image: url("../images/exuu5e8qqus612.jpg"); 
     background-size:cover;
     color:#344e41;
     font-family:RocknRollOne-Regular;
@@ -63,27 +63,27 @@ ul li a:hover:not(.active) {
 
 @font-face {
     font-family:SherwoodRegular;
-    src: url(../fonts/SherwoodRegular.ttf) format("truetype");
+    src: url("../fonts/SherwoodRegular.ttf") format("truetype");
 }
 
 @font-face {
     font-family:RocknRollOne-Regular;
-    src: url(../fonts/RocknRollOne-Regular.ttf) format("truetype");
+    src: url("../fonts/RocknRollOne-Regular.ttf") format("truetype");
 }
 
 @font-face {
     font-family:ReggaeOne-Regular;
-    src: url(../fonts/ReggaeOne-Regular.ttf) format("truetype");
+    src: url("../fonts/ReggaeOne-Regular.ttf") format("truetype");
 }
 
 @font-face {
     font-family:AncientHylian;
-    src: url(../fonts/AncientHylian.otf) format("opentype");
+    src: url("../fonts/AncientHylian.otf") format("opentype");
 }
 
 @font-face {
     font-family:BOTW;
-    src: url(../fonts/TheWildBreathOfZelda-15Lv.ttf) format("truetype")
+    src: url("../fonts/TheWildBreathOfZelda-15Lv.ttf") format("truetype")
 }
 
 h1 {
